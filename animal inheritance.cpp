@@ -14,7 +14,7 @@ class Dog : public Animal
  public:
   void makeSound() 
   {
-    cout << "The dog barks." << endl;
+    cout << "The dog barkss." << endl;
   }
 };
 
